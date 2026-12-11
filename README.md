@@ -19,6 +19,7 @@ Open [http://localhost:8501](http://localhost:8501). Try “Find available books
 ```sh
 python -m unittest -v
 ```
+the fresh_library.db just exists so i can test for demo
 
 ## For presentation demo
 "Show only available machine learning books."
